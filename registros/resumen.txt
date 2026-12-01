@@ -1,13 +1,12 @@
 BOT INTRADIA AGRESIVO - CUENTA PAPER (dinero ficticio)
-Actualizado: 27/11/2026 15:40 UTC
-Última sesión: 2026-11-27: -2,247.12 $ (-2.24%), 4 operaciones, fin de la ventana
+Actualizado: 01/12/2026 15:40 UTC
+Última sesión: 2026-12-01: +93.45 $ (+0.10%), 8 operaciones, fin de la ventana
 
-Patrimonio: 98,254.74 $
-Desde que empezó el bot intradía (100,433.08 $): -2,178.34 $ (-2.17%)
-Días operados: 19  (en positivo: 6)
+Patrimonio: 98,344.05 $
+Desde que empezó el bot intradía (100,433.08 $): -2,089.03 $ (-2.08%)
+Días operados: 20  (en positivo: 7)
 
 ÚLTIMOS DÍAS:
-  2026-11-11     -702.19 $  (-0.67%)  6 operaciones
   2026-11-12   -1,577.87 $  (-1.52%)  5 operaciones
   2026-11-13   +3,048.39 $  (+2.98%)  7 operaciones
   2026-11-16      +21.63 $  (+0.02%)  5 operaciones
@@ -17,3 +16,4 @@ Días operados: 19  (en positivo: 6)
   2026-11-24   -1,103.56 $  (-1.05%)  5 operaciones
   2026-11-25   -3,559.29 $  (-3.42%)  6 operaciones
   2026-11-27   -2,247.12 $  (-2.24%)  4 operaciones
+  2026-12-01      +93.45 $  (+0.10%)  8 operaciones

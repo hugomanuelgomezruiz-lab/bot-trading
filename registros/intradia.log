@@ -239,3 +239,17 @@
 2026-11-27 15:40:28  INFO    Resultado del día: 2026-11-27: -2,247.12 $ (-2.24%), 4 operaciones, fin de la ventana
 2026-11-27 23:43:50  INFO    La sesión de hoy ya se hizo. Salgo (ahorro minutos).
 2026-12-01 06:07:39  INFO    Bolsa cerrada. Salgo.
+2026-12-01 14:28:12  INFO    La bolsa abre en 2 min: espero.
+2026-12-01 14:30:10  INFO    ==== Sesión 2026-12-01: 14:30 -> 15:40 UTC. Patrimonio 98250.60 $ ====
+2026-12-01 14:30:10  INFO    Espero a que se forme el rango de apertura (14:45 UTC).
+2026-12-01 14:45:05  INFO    Rangos: NVDA 155.89-158.68, TSLA 413.20-419.23, AMD 434.95-442.06, META 632.13-639.00, AAPL 348.51-351.65, AMZN 251.11-256.26, MSFT 479.00-484.72, GOOGL 294.59-297.31, NFLX 60.88-61.38, AVGO 330.04-334.91, PLTR 170.81-175.98, COIN 110.08-113.46, QQQ 659.61-662.45, SPY 734.45-736.60
+2026-12-01 14:46:06  INFO    LARGO AMD x110 a ~443.43 | stop 439.88 | objetivo 450.54 | fuerza 0.19
+2026-12-01 14:48:06  INFO    LARGO META x76 a ~639.37 | stop 635.93 | objetivo 646.24 | fuerza 0.05
+2026-12-01 14:49:06  INFO    LARGO QQQ x74 a ~664.11 | stop 661.79 | objetivo 668.76 | fuerza 0.59
+2026-12-01 14:49:06  INFO    LARGO SPY x67 a ~737.14 | stop 734.56 | objetivo 742.30 | fuerza 0.25
+2026-12-01 14:58:07  INFO    LARGO GOOGL x166 a ~299.01 | stop 297.65 | objetivo 301.74 | fuerza 0.62
+2026-12-01 14:59:08  INFO    LARGO AVGO x147 a ~337.35 | stop 334.92 | objetivo 342.22 | fuerza 0.50
+2026-12-01 15:08:09  INFO    LARGO AMZN x191 a ~257.57 | stop 255.00 | objetivo 262.72 | fuerza 0.26
+2026-12-01 15:08:09  INFO    LARGO PLTR x278 a ~177.20 | stop 174.62 | objetivo 182.37 | fuerza 0.24
+2026-12-01 15:40:15  INFO    Cierro todo (fin de la ventana).
+2026-12-01 15:40:18  INFO    Resultado del día: 2026-12-01: +93.45 $ (+0.10%), 8 operaciones, fin de la ventana
